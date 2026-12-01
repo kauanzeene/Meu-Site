@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO: título e descrição que aparecem no Google ===== -->
+  <title>Criação de Landing Page em São Paulo | Kõan Web Studio</title>
+  <meta name="description" content="Landing pages rápidas, feitas para o celular e com botão de WhatsApp para pequenos negócios e prestadores de serviço. A partir de R$ 350, pagamento único.">
+  <link rel="canonical" href="https://SEU-DOMINIO.com.br/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Kõan Web Studio">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="color-scheme" content="dark">
+  <!-- Google Search Console (opcional): se for verificar pela meta tag, cole a sua aqui -->
+  <!-- <meta name="google-site-verification" content="COLE-SEU-CODIGO-AQUI"> -->
+
+  <!-- ===== Prévia com imagem ao compartilhar o link (WhatsApp, Instagram, Facebook) ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Kõan Web Studio">
+  <meta property="og:title" content="Uma página que faz o cliente chamar você no WhatsApp">
+  <meta property="og:description" content="Landing pages rápidas e feitas para o celular, para pequenos negócios e prestadores de serviço. Planos a partir de R$ 350.">
+  <meta property="og:url" content="https://SEU-DOMINIO.com.br/">
+  <meta property="og:image" content="https://SEU-DOMINIO.com.br/img/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kõan Web Studio: uma página que faz o cliente chamar você no WhatsApp. Landing pages a partir de R$ 350.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== Ícones ===== -->
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- ===== Fontes hospedadas no próprio site (carregam mais rápido) ===== -->
+  <link rel="preload" href="fonts/poppins-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <!-- ===== Dados estruturados: explicam ao Google quem você é, os planos e as dúvidas ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://SEU-DOMINIO.com.br/#site",
+        "url": "https://SEU-DOMINIO.com.br/",
+        "name": "Kõan Web Studio",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://SEU-DOMINIO.com.br/#negocio"
+        },
+        "alternateName": "Kõan"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://SEU-DOMINIO.com.br/#pagina",
+        "url": "https://SEU-DOMINIO.com.br/",
+        "name": "Criação de Landing Page em São Paulo | Kõan Web Studio",
+        "description": "Landing pages rápidas, feitas para o celular e com botão de WhatsApp para pequenos negócios e prestadores de serviço. A partir de R$ 350, pagamento único.",
+        "inLanguage": "pt-BR",
+        "isPartOf": {
+          "@id": "https://SEU-DOMINIO.com.br/#site"
+        },
+        "about": {
+          "@id": "https://SEU-DOMINIO.com.br/#negocio"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://SEU-DOMINIO.com.br/img/og-image.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "dateModified": "2026-12-01"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://SEU-DOMINIO.com.br/#kauan",
+        "name": "Kauan Fernandes",
+        "jobTitle": "Criador de landing pages",
+        "url": "https://SEU-DOMINIO.com.br/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "worksFor": {
+          "@id": "https://SEU-DOMINIO.com.br/#negocio"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://SEU-DOMINIO.com.br/#negocio",
+        "name": "Kõan Web Studio",
+        "description": "Criação de landing pages rápidas e feitas para o celular, com botão de WhatsApp, para pequenos negócios e prestadores de serviço em São Paulo (SP) e em todo o Brasil.",
+        "url": "https://SEU-DOMINIO.com.br/",
+        "image": "https://SEU-DOMINIO.com.br/img/og-image.jpg",
+        "logo": "https://SEU-DOMINIO.com.br/img/icon-512.png",
+        "telephone": "+55 11 99886-6487",
+        "priceRange": "R$ 50 a R$ 700",
+        "currenciesAccepted": "BRL",
+        "paymentAccepted": "Pix",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "São Paulo"
+          },
+          {
+            "@type": "Country",
+            "name": "Brasil"
+          }
+        ],
+        "founder": {
+          "@id": "https://SEU-DOMINIO.com.br/#kauan"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+55 11 99886-6487",
+          "url": "https://wa.me/5511998866487",
+          "availableLanguage": "pt-BR",
+          "areaServed": "BR"
+        },
+        "knowsAbout": [
+          "Landing page",
+          "Criação de sites",
+          "Perfil da Empresa no Google",
+          "Google Analytics",
+          "Pixel do Meta"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Planos de landing page",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Plano Essencial",
+              "description": "Página personalizada, feita para o celular, com botão de WhatsApp, cadeado de segurança, prévia ao compartilhar e 1 rodada de ajustes.",
+              "url": "https://SEU-DOMINIO.com.br/#planos",
+              "price": "350.00",
+              "priceCurrency": "BRL",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": 350,
+                "priceCurrency": "BRL"
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Landing page (plano Essencial)",
+                "serviceType": "Criação de landing page"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Completo",
+              "description": "Tudo do Essencial, mais textos a partir de entrevista, Perfil da Empresa no Google, Google Analytics e Pixel do Meta, relatório após 30 dias e 2 rodadas de ajustes.",
+              "url": "https://SEU-DOMINIO.com.br/#planos",
+              "price": "700.00",
+              "priceCurrency": "BRL",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": 700,
+                "priceCurrency": "BRL"
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Landing page (plano Completo)",
+                "serviceType": "Criação de landing page"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Manutenção",
+              "description": "Hospedagem e domínio, troca de textos, preços e fotos, suporte se o site sair do ar e atendimento pelo WhatsApp.",
+              "url": "https://SEU-DOMINIO.com.br/#planos",
+              "price": "50.00",
+              "priceCurrency": "BRL",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": 50,
+                "priceCurrency": "BRL",
+                "unitCode": "MON",
+                "unitText": "mês"
+              },
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Manutenção de site",
+                "serviceType": "Manutenção e hospedagem de site"
+              }
+            }
+          ]
+        },
+        "alternateName": "Kõan"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://SEU-DOMINIO.com.br/#duvidas",
+        "inLanguage": "pt-BR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quanto custa uma landing page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A criação custa a partir de R$ 350 no plano Essencial e a partir de R$ 700 no plano Completo, com pagamento único. Se você quiser que eu cuide do site depois que ele estiver no ar, a Manutenção custa a partir de R$ 50 por mês. O domínio próprio (.com.br) é opcional e custa R$ 40 por ano, pago direto ao Registro.br."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que é uma landing page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É uma página única com um objetivo só: fazer o visitante entrar em contato com você. Em vez de um site cheio de menus, ela mostra o que você faz, para quem e onde atende, e leva sempre para o mesmo lugar: o botão do WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre o plano Essencial e o Completo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Essencial coloca o seu negócio na internet com cara profissional: página personalizada, rápida no celular, botão de WhatsApp com mensagem pronta, cadeado de segurança, prévia com imagem ao compartilhar o link e 1 rodada de ajustes. O Completo tem tudo isso e ainda textos escritos a partir de uma entrevista com você, Perfil da Empresa no Google configurado, Google Analytics e Pixel do Meta instalados, relatório de visitas e cliques após 30 dias e 2 rodadas de ajustes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto tempo leva para a minha página ficar pronta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O prazo de entrega é combinado antes de começar. Ele depende do plano escolhido e de quando você me envia o material, como logo, fotos e a lista de serviços."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona o pagamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você paga 50% para começar e 50% na entrega, e o pagamento pode ser feito por Pix. Antes de a página ir ao ar, você vê a prévia e aprova."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso pagar mensalidade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Os planos Essencial e Completo são de pagamento único. A Manutenção mensal é opcional: serve para quem prefere que eu cuide da hospedagem e do domínio, faça as trocas de textos, preços e fotos e dê suporte se o site sair do ar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso ter um domínio próprio (.com.br)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não é obrigatório: sem ele, a página funciona normalmente em um endereço gratuito. O domínio próprio (como seunegocio.com.br) custa R$ 40 por ano, é pago direto ao Registro.br e fica registrado no seu nome."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Minha página vai aparecer no Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A página é feita para isso: rápida, adaptada para o celular e com cadeado de segurança, pontos que o Google leva em conta. No plano Completo, eu também configuro o Perfil da Empresa no Google, que coloca o seu negócio no Google Maps. Ninguém pode garantir a primeira posição, mas você começa com a base certa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Você atende só em São Paulo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. Sou de São Paulo (SP) e atendo negócios da cidade e de todo o Brasil. Todo o processo é feito pela internet: conversa, envio de material, prévia e aprovação, tudo pelo WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que eu preciso enviar para começar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sua logo (se tiver), fotos do seu trabalho, a lista de serviços e, se quiser mostrar, preços, horários e a região onde você atende. No plano Completo, a gente conversa em uma entrevista e eu escrevo os textos para você."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso mudar a página depois que ela estiver no ar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Antes de publicar, você tem 1 rodada de ajustes no Essencial e 2 no Completo. Depois que o site estiver no ar, a Manutenção inclui trocas de textos, preços e fotos. Sem a Manutenção, as alterações são orçadas à parte."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></symbol>
+  <symbol id="i-marca" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#dc1a4a"/><path fill="#fff" d="M15 15h9.5v14.2L36.6 15H48L34.4 30.4 49 49H37.4L27.6 35.8 24.5 39.2V49H15z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-cartao" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></g></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.8v5.4c0 4.3-2.9 8-7 9.8-4.1-1.8-7-5.5-7-9.8V5.8L12 3z"/><path d="M9 12l2.2 2.2L15.5 10"/></g></symbol>
+  <symbol id="i-lupa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-grafico" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></g></symbol>
+</svg>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap topo__in">
+    <a class="marca" href="#inicio" aria-label="Kõan Web Studio, início da página">
+      <svg class="marca__icone" aria-hidden="true"><use href="#i-marca"/></svg>
+      <span class="marca__nome">Kõan <span>Web Studio</span></span>
+    </a>
+    <nav class="menu" aria-label="Seções da página">
+      <a href="#planos">Planos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#google">Google</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--primario btn--topo" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-plano="topo" aria-label="Pedir orçamento no WhatsApp">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir orçamento</span>
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ TOPO / OFERTA ============ -->
+  <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+    <div class="wrap hero__in">
+      <h1 id="hero-titulo">
+        <span class="hero__selo">Criação de landing page em São Paulo e todo o Brasil<span class="sr-only">:</span></span>
+        <span class="hero__titulo">Uma página que faz o cliente chamar você no <span class="destaque">WhatsApp.</span></span>
+      </h1>
+      <p class="hero__sub">Sites rápidos e feitos para o celular, para pequenos negócios e prestadores de serviço. Quem visita entende o que você faz e, com um toque, já te chama com a mensagem pronta.</p>
+      <div class="hero__acoes">
+        <a class="btn btn--primario btn--grande" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-plano="hero">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento no WhatsApp
+        </a>
+        <a class="btn btn--contorno btn--grande" href="#planos">
+          Ver planos e valores<svg aria-hidden="true"><use href="#i-seta"/></svg>
+        </a>
+      </div>
+      <ul class="hero__fatos">
+        <li>A partir de <strong>R$ 350</strong></li>
+        <li>Pagamento único</li>
+        <li>Você aprova antes de ir ao ar</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PARA QUEM É ============ -->
+  <section class="secao paraquem" aria-labelledby="paraquem-titulo">
+    <div class="wrap paraquem__in">
+      <div class="paraquem__texto">
+        <div class="revela">
+          <p class="rotulo">Para quem é</p>
+          <h2 id="paraquem-titulo">Para quem atende pelo WhatsApp e quer ser encontrado no Google</h2>
+          <p class="paraquem__intro">O Instagram mostra o seu dia a dia. Mas quem procura um serviço no Google encontra sites e empresas no Google Maps, e chama quem passa mais confiança. A landing page junta em uma página só tudo o que o cliente precisa saber para te chamar.</p>
+          <ul class="nichos" aria-label="Exemplos de negócios atendidos">
+            <li>Barbearias</li>
+            <li>Salões e estética</li>
+            <li>Clínicas e consultórios</li>
+            <li>Personal trainers</li>
+            <li>Oficinas mecânicas</li>
+            <li>Hamburguerias e delivery</li>
+            <li>Prestadores de serviço</li>
+          </ul>
+        </div>
+        <ul class="motivos">
+          <li class="motivo revela">
+            <span class="motivo__icone" aria-hidden="true"><svg><use href="#i-lupa"/></svg></span>
+            <div>
+              <h3>Aparece quando procuram por você</h3>
+              <p>Com um endereço próprio na internet, a sua página pode aparecer no Google quando alguém pesquisa o seu serviço ou o nome do seu negócio.</p>
+            </div>
+          </li>
+          <li class="motivo revela">
+            <span class="motivo__icone" aria-hidden="true"><svg><use href="#i-escudo"/></svg></span>
+            <div>
+              <h3>Passa confiança antes da primeira conversa</h3>
+              <p>Serviços, fotos e informações organizados, com a cara do seu negócio. O cliente chega no WhatsApp já sabendo o que você faz.</p>
+            </div>
+          </li>
+          <li class="motivo revela">
+            <span class="motivo__icone" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>
+            <div>
+              <h3>Leva direto para o WhatsApp</h3>
+              <p>Um toque no botão e a conversa começa com a mensagem pronta. Sem formulário, sem cadastro e sem cliente perdido no caminho.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cartão com o exemplo no celular. Os textos do exemplo ficam em data-t
+           (mostrados pelo CSS) para não se misturarem com o conteúdo que o Google lê. -->
+      <div class="vitrine revela">
+        <p class="vitrine__numero">1 toque</p>
+        <p class="vitrine__legenda">entre o seu site e a conversa no WhatsApp</p>
+        <div class="vitrine__palco" aria-hidden="true">
+          <div class="cena">
+            <span class="cena__tag">Exemplo de página</span>
+            <div class="fone">
+              <div class="fone__tela">
+                <div class="demo">
+                  <div class="demo__nav">
+                    <span class="demo__logo"><span data-t="Navalha"></span><small data-t="Barbearia"></small></span>
+                    <span class="demo__menu"><i></i><i></i></span>
+                  </div>
+                  <div class="demo__hero">
+                    <span class="demo__local" data-t="São Paulo · Zona Sul"></span>
+                    <span class="demo__titulo" data-t="Corte e barba com hora marcada"></span>
+                    <span class="demo__texto" data-t="Escolha o horário e agende direto pelo WhatsApp."></span>
+                    <span class="demo__btn" data-t="Agendar horário"><svg><use href="#i-wa"/></svg></span>
+                  </div>
+                  <div class="demo__foto"><span data-t="Fotos reais do seu trabalho"></span></div>
+                  <div class="demo__lista">
+                    <span class="demo__h" data-t="Serviços"></span>
+                    <span class="demo__item" data-t="Corte masculino"></span>
+                    <span class="demo__item" data-t="Barba completa"></span>
+                    <span class="demo__item" data-t="Corte + barba"></span>
+                  </div>
+                  <div class="demo__barra"><span class="demo__barra-btn" data-t="Chamar no WhatsApp"><svg><use href="#i-wa"/></svg></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="chat">
+              <div class="chat__bolha">
+                <span class="chat__texto" data-t="Olá! Vi o seu site e quero agendar um horário."></span>
+                <span class="chat__meta" data-t="14:32"></span>
+              </div>
+              <span class="chat__legenda">Mensagem pronta, enviada pelo botão do seu site</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLANOS E VALORES ============ -->
+  <section class="secao planos" id="planos" aria-labelledby="planos-titulo">
+    <div class="wrap">
+      <header class="secao__topo secao__topo--duplo revela">
+        <div>
+          <p class="rotulo">Planos e valores</p>
+          <h2 id="planos-titulo">Planos e valores de landing page</h2>
+        </div>
+        <p>Pagamento único nos planos de criação. O valor final e o prazo são combinados com você antes de começar.</p>
+      </header>
+
+      <div class="planos__grade">
+        <article class="plano plano--essencial revela" aria-labelledby="plano-essencial">
+          <div class="plano__cab">
+            <span class="plano__num" aria-hidden="true">01</span>
+            <h3 class="plano__nome" id="plano-essencial">Essencial</h3>
+            <p class="plano__desc">Para colocar o seu negócio na internet com cara profissional.</p>
+          </div>
+          <p class="plano__preco">
+            <span class="plano__apartir">a partir de</span>
+            <span class="plano__valor"><small>R$</small>350</span>
+            <span class="plano__modo">pagamento único</span>
+          </p>
+          <ul class="plano__itens">
+            <li>Página personalizada com a cara do seu negócio</li>
+            <li>Feita para o celular e rápida para abrir</li>
+            <li>Botão de WhatsApp com mensagem pronta</li>
+            <li>Site publicado com cadeado de segurança</li>
+            <li>Prévia com imagem ao compartilhar o link</li>
+            <li>1 rodada de ajustes</li>
+          </ul>
+          <a class="btn btn--contorno btn--bloco" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20do%20plano%20Essencial." target="_blank" rel="noopener" data-plano="essencial">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o Essencial
+          </a>
+        </article>
+
+        <article class="plano plano--completo revela" aria-labelledby="plano-completo">
+          <div class="plano__cab">
+            <span class="plano__num" aria-hidden="true">02</span>
+            <div class="plano__linha">
+              <h3 class="plano__nome" id="plano-completo">Completo</h3>
+              <span class="selo">Recomendado</span>
+            </div>
+            <p class="plano__desc">Para atrair mais clientes e saber de onde eles vêm.</p>
+          </div>
+          <p class="plano__preco">
+            <span class="plano__apartir">a partir de</span>
+            <span class="plano__valor"><small>R$</small>700</span>
+            <span class="plano__modo">pagamento único</span>
+          </p>
+          <ul class="plano__itens">
+            <li>Tudo o que está no plano Essencial</li>
+            <li>Textos escritos a partir de uma entrevista com você</li>
+            <li>Perfil da Empresa no Google configurado</li>
+            <li>Google Analytics e Pixel do Meta instalados</li>
+            <li>Relatório de visitas e cliques após 30 dias</li>
+            <li>2 rodadas de ajustes</li>
+          </ul>
+          <a class="btn btn--primario btn--bloco" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20do%20plano%20Completo." target="_blank" rel="noopener" data-plano="completo">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o Completo
+          </a>
+        </article>
+
+        <article class="plano plano--manutencao revela" aria-labelledby="plano-manutencao">
+          <div class="plano__cab">
+            <span class="plano__num" aria-hidden="true">03</span>
+            <h3 class="plano__nome" id="plano-manutencao">Manutenção</h3>
+            <p class="plano__desc">Depois que o site estiver no ar, eu cuido dele para você. Vale para qualquer plano.</p>
+          </div>
+          <p class="plano__preco">
+            <span class="plano__apartir">a partir de</span>
+            <span class="plano__valor"><small>R$</small>50</span>
+            <span class="plano__modo">por mês</span>
+          </p>
+          <ul class="plano__itens">
+            <li>Hospedagem e domínio</li>
+            <li>Troca de textos, preços e fotos</li>
+            <li>Suporte se o site sair do ar</li>
+            <li>Atendimento pelo WhatsApp</li>
+          </ul>
+          <a class="btn btn--contorno" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20quero%20saber%20mais%20sobre%20o%20plano%20de%20Manuten%C3%A7%C3%A3o." target="_blank" rel="noopener" data-plano="manutencao">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg>Quero a Manutenção
+          </a>
+        </article>
+      </div>
+
+      <ul class="garantias">
+        <li class="revela"><svg aria-hidden="true"><use href="#i-relogio"/></svg><span>Prazo de entrega combinado antes de começar</span></li>
+        <li class="revela"><svg aria-hidden="true"><use href="#i-cartao"/></svg><span>50% para começar e 50% na entrega</span></li>
+        <li class="revela"><svg aria-hidden="true"><use href="#i-escudo"/></svg><span>Você aprova a página antes de ela ir ao ar</span></li>
+      </ul>
+      <p class="planos__nota">Domínio próprio (.com.br) é opcional: R$ 40 por ano, pago direto ao Registro.br.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="secao etapas" id="como-funciona" aria-labelledby="etapas-titulo">
+    <div class="wrap">
+      <header class="secao__topo revela">
+        <p class="rotulo">Como funciona</p>
+        <h2 id="etapas-titulo">Do primeiro “oi” à página no ar</h2>
+        <p>Tudo combinado por escrito pelo WhatsApp, sem surpresa no meio do caminho.</p>
+      </header>
+      <ol class="etapas__lista revela">
+        <li class="etapa">
+          <h3>Você me chama no WhatsApp</h3>
+          <p>Conta sobre o seu negócio. Eu indico o plano certo e combinamos valor e prazo antes de começar.</p>
+        </li>
+        <li class="etapa">
+          <h3>Entrada de 50% e material</h3>
+          <p>Você paga a entrada e me manda logo, fotos e serviços. No plano Completo, eu faço uma entrevista com você e escrevo os textos.</p>
+        </li>
+        <li class="etapa">
+          <h3>Você vê a prévia e pede ajustes</h3>
+          <p>Mando o link para você abrir no seu celular. São 1 rodada de ajustes no Essencial e 2 no Completo.</p>
+        </li>
+        <li class="etapa">
+          <h3>Aprovou, vai ao ar</h3>
+          <p>Publico o site com cadeado de segurança e você paga os outros 50% na entrega. O link já sai pronto para divulgar.</p>
+        </li>
+      </ol>
+      <p class="etapas__extra revela"><svg aria-hidden="true"><use href="#i-grafico"/></svg><span>No plano Completo, 30 dias depois da publicação você recebe um relatório de visitas e cliques da sua página.</span></p>
+    </div>
+  </section>
+
+  <!-- ============ GOOGLE ============ -->
+  <section class="secao google" id="google" aria-labelledby="google-titulo">
+    <div class="wrap google__in">
+      <div class="google__texto">
+        <header class="revela">
+          <p class="rotulo">Google</p>
+          <h2 id="google-titulo">Feita para ser encontrada no Google</h2>
+          <p class="google__intro">Quando alguém pesquisa “barbearia perto de mim” ou o nome do seu negócio, o Google mostra os sites e os perfis de empresa que considera mais úteis. Veja o que a sua página já sai pronta para ter:</p>
+        </header>
+        <ul class="google__lista">
+          <li class="revela">
+            <div class="google__item-topo"><h3>Rápida e feita para o celular</h3><span class="tag">Todos os planos</span></div>
+            <p>O Google analisa principalmente a versão para celular dos sites, e quem pesquisa pelo celular desiste de página lenta.</p>
+          </li>
+          <li class="revela">
+            <div class="google__item-topo"><h3>Cadeado de segurança (HTTPS)</h3><span class="tag">Todos os planos</span></div>
+            <p>O navegador mostra que o site é seguro. Sem o cadeado, ele avisa o visitante que a página “não é segura”.</p>
+          </li>
+          <li class="revela">
+            <div class="google__item-topo"><h3>Prévia com imagem ao compartilhar</h3><span class="tag">Todos os planos</span></div>
+            <p>O seu link aparece com foto e título no WhatsApp e nas redes sociais, em vez de um endereço solto.</p>
+          </li>
+          <li class="revela">
+            <div class="google__item-topo"><h3>Perfil da Empresa no Google</h3><span class="tag tag--destaque">Plano Completo</span></div>
+            <p>É o quadro com endereço, horário, fotos e botões de ligar e de rota que aparece na busca e no Google Maps.</p>
+          </li>
+          <li class="revela">
+            <div class="google__item-topo"><h3>Google Analytics e Pixel do Meta</h3><span class="tag tag--destaque">Plano Completo</span></div>
+            <p>Mostram quantas pessoas visitaram, de onde vieram e quantas clicaram no WhatsApp. E permitem anunciar no Instagram para quem já visitou.</p>
+          </li>
+        </ul>
+        <p class="google__aviso revela">Ninguém consegue garantir a primeira posição no Google, então desconfie de quem promete. O que eu entrego é a base certa para o seu negócio ser encontrado.</p>
+      </div>
+
+      <figure class="busca revela">
+        <div class="busca__tela" aria-hidden="true">
+          <div class="busca__barra"><svg><use href="#i-lupa"/></svg><span data-t="barbearia zona sul sp"></span></div>
+          <div class="busca__perfil">
+            <div class="busca__mapa"><svg class="busca__pin"><use href="#i-pin"/></svg></div>
+            <div class="busca__info">
+              <span class="busca__nome" data-t="Navalha Barbearia"></span>
+              <span class="busca__cat" data-t="Barbearia em São Paulo"></span>
+              <span class="busca__hora"><b data-t="Aberto"></b><span data-t=" · Fecha às 20:00"></span></span>
+              <span class="busca__botoes"><span data-t="Site"></span><span data-t="Rotas"></span><span data-t="Ligar"></span></span>
+            </div>
+          </div>
+          <div class="busca__res">
+            <span class="busca__fonte"><span class="busca__fav" data-t="N"></span><span class="busca__ident"><span class="busca__site" data-t="Navalha Barbearia"></span><span class="busca__url" data-t="https://www.seunegocio.com.br"></span></span></span>
+            <span class="busca__titulo" data-t="Corte e barba com hora marcada na Zona Sul de SP"></span>
+            <span class="busca__desc" data-t="Corte, barba e acabamento com hora marcada. Agende seu horário direto pelo WhatsApp."></span>
+          </div>
+        </div>
+        <figcaption>Exemplo: o Perfil da Empresa e o site de um negócio aparecendo na mesma busca.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ DÚVIDAS (FAQ) ============ -->
+  <section class="secao duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+    <div class="wrap duvidas__in">
+      <div class="duvidas__intro revela">
+        <p class="rotulo">Dúvidas</p>
+        <h2 id="duvidas-titulo">Perguntas frequentes sobre landing page</h2>
+        <p>Não achou o que procurava? Me chame no WhatsApp que eu respondo.</p>
+        <a class="btn btn--contorno" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20as%20landing%20pages." target="_blank" rel="noopener" data-plano="duvida">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Tirar uma dúvida
+        </a>
+      </div>
+      <div class="faq">
+        <details class="faq__item" name="faq" open>
+          <summary><h3>Quanto custa uma landing page?</h3></summary>
+          <div class="faq__resposta"><p>A criação custa a partir de R$ 350 no plano Essencial e a partir de R$ 700 no plano Completo, com pagamento único. Se você quiser que eu cuide do site depois que ele estiver no ar, a Manutenção custa a partir de R$ 50 por mês. O domínio próprio (.com.br) é opcional e custa R$ 40 por ano, pago direto ao Registro.br.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>O que é uma landing page?</h3></summary>
+          <div class="faq__resposta"><p>É uma página única com um objetivo só: fazer o visitante entrar em contato com você. Em vez de um site cheio de menus, ela mostra o que você faz, para quem e onde atende, e leva sempre para o mesmo lugar: o botão do WhatsApp.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Qual a diferença entre o plano Essencial e o Completo?</h3></summary>
+          <div class="faq__resposta"><p>O Essencial coloca o seu negócio na internet com cara profissional: página personalizada, rápida no celular, botão de WhatsApp com mensagem pronta, cadeado de segurança, prévia com imagem ao compartilhar o link e 1 rodada de ajustes. O Completo tem tudo isso e ainda textos escritos a partir de uma entrevista com você, Perfil da Empresa no Google configurado, Google Analytics e Pixel do Meta instalados, relatório de visitas e cliques após 30 dias e 2 rodadas de ajustes.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Quanto tempo leva para a minha página ficar pronta?</h3></summary>
+          <div class="faq__resposta"><p>O prazo de entrega é combinado antes de começar. Ele depende do plano escolhido e de quando você me envia o material, como logo, fotos e a lista de serviços.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Como funciona o pagamento?</h3></summary>
+          <div class="faq__resposta"><p>Você paga 50% para começar e 50% na entrega, e o pagamento pode ser feito por Pix. Antes de a página ir ao ar, você vê a prévia e aprova.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Preciso pagar mensalidade?</h3></summary>
+          <div class="faq__resposta"><p>Não. Os planos Essencial e Completo são de pagamento único. A Manutenção mensal é opcional: serve para quem prefere que eu cuide da hospedagem e do domínio, faça as trocas de textos, preços e fotos e dê suporte se o site sair do ar.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Preciso ter um domínio próprio (.com.br)?</h3></summary>
+          <div class="faq__resposta"><p>Não é obrigatório: sem ele, a página funciona normalmente em um endereço gratuito. O domínio próprio (como seunegocio.com.br) custa R$ 40 por ano, é pago direto ao Registro.br e fica registrado no seu nome.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Minha página vai aparecer no Google?</h3></summary>
+          <div class="faq__resposta"><p>A página é feita para isso: rápida, adaptada para o celular e com cadeado de segurança, pontos que o Google leva em conta. No plano Completo, eu também configuro o Perfil da Empresa no Google, que coloca o seu negócio no Google Maps. Ninguém pode garantir a primeira posição, mas você começa com a base certa.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Você atende só em São Paulo?</h3></summary>
+          <div class="faq__resposta"><p>Não. Sou de São Paulo (SP) e atendo negócios da cidade e de todo o Brasil. Todo o processo é feito pela internet: conversa, envio de material, prévia e aprovação, tudo pelo WhatsApp.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>O que eu preciso enviar para começar?</h3></summary>
+          <div class="faq__resposta"><p>Sua logo (se tiver), fotos do seu trabalho, a lista de serviços e, se quiser mostrar, preços, horários e a região onde você atende. No plano Completo, a gente conversa em uma entrevista e eu escrevo os textos para você.</p></div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary><h3>Posso mudar a página depois que ela estiver no ar?</h3></summary>
+          <div class="faq__resposta"><p>Sim. Antes de publicar, você tem 1 rodada de ajustes no Essencial e 2 no Completo. Depois que o site estiver no ar, a Manutenção inclui trocas de textos, preços e fotos. Sem a Manutenção, as alterações são orçadas à parte.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHAMADA FINAL ============ -->
+  <section class="cta" id="contato" aria-labelledby="cta-titulo">
+    <div class="wrap cta__in revela">
+      <p class="rotulo">Pronto para começar?</p>
+      <h2 id="cta-titulo">Gostou? Me chame no WhatsApp e peça seu <span class="destaque">orçamento.</span></h2>
+      <p class="cta__sub">Conte sobre o seu negócio. Eu indico o plano certo e combinamos valor e prazo antes de começar.</p>
+      <div class="cta__acoes">
+        <a class="btn btn--primario btn--grande" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-plano="final">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp
+        </a>
+        <a class="btn btn--contorno btn--grande" href="#planos">
+          Ver planos<svg aria-hidden="true"><use href="#i-seta"/></svg>
+        </a>
+      </div>
+      <p class="cta__contato">
+        <span>WhatsApp: <a href="tel:+5511998866487">(11) 99886-6487</a></span>
+        <span>Atendimento online</span>
+        <span>São Paulo (SP) e todo o Brasil</span>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape__in">
+      <div class="rodape__marca">
+        <a class="marca" href="#inicio">
+          <svg class="marca__icone" aria-hidden="true"><use href="#i-marca"/></svg>
+          <span class="marca__nome">Kõan <span>Web Studio</span></span>
+        </a>
+        <p>Criação de landing pages para pequenos negócios e prestadores de serviço em São Paulo (SP) e em todo o Brasil.</p>
+      </div>
+      <nav class="rodape__col" aria-label="Rodapé">
+        <p class="rodape__titulo">Navegação</p>
+        <a href="#planos">Planos e valores</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#google">Google</a>
+        <a href="#duvidas">Perguntas frequentes</a>
+      </nav>
+      <div class="rodape__col">
+        <p class="rodape__titulo">Contato</p>
+        <a href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-plano="rodape">WhatsApp (11) 99886-6487</a>
+        <p>Atendimento online<br>São Paulo (SP) e todo o Brasil</p>
+      </div>
+    </div>
+    <div class="rodape__base">
+      <p>© <span data-ano>2026</span> Kõan Web Studio. Todos os direitos reservados.</p>
+      <a href="privacidade.html">Política de privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flutuante" href="https://wa.me/5511998866487?text=Ol%C3%A1%21%20Vi%20o%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" data-plano="flutuante" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zm-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z"/></svg>
+</a>
+
+</body>
+</html>

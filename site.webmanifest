@@ -1,0 +1,14 @@
+{
+  "name": "Kõan Web Studio · Landing Pages",
+  "short_name": "Kõan",
+  "description": "Criação de landing pages para pequenos negócios e prestadores de serviço em São Paulo e todo o Brasil.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

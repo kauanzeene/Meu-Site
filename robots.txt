@@ -1,0 +1,5 @@
+# Libera o site inteiro para o Google e outros buscadores
+User-agent: *
+Allow: /
+
+Sitemap: https://SEU-DOMINIO.com.br/sitemap.xml
