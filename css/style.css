@@ -1620,3 +1620,23 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .motivo:hover, .plano:hover, .google__lista li:hover, .garantias li:hover, .etapas__extra:hover { transform: none; }
 }
+
+/* ==========================================================================
+   FOGO VERMELHO DE FUNDO
+   Um <canvas> fixo atrás do site, com chamas subindo do rodapé da tela.
+   As chamas são desenhadas pelo js/script.js. Sem JavaScript, ou para quem
+   prefere menos movimento, fica só um brilho vermelho parado embaixo.
+   Para tirar o fogo: apague este bloco e a linha <canvas class="fogo"> do index.html.
+   ========================================================================== */
+.fogo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  /* brilho parado (aparece até o JS começar a desenhar) */
+  background: radial-gradient(120% 45% at 50% 100%, rgba(220, 26, 74, .22), rgba(255, 90, 40, .06) 45%, transparent 70%);
+  opacity: .9;
+}
+.fogo.aceso { background: none; }
