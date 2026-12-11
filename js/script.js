@@ -108,3 +108,17 @@
     ids.forEach(function (id) { observaMenu.observe(document.getElementById(id)); });
   }
 })();
+
+/* ---------- Luz que segue o mouse nos cartões (só em computador) ---------- */
+(function () {
+  'use strict';
+  if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  var seletor = '.motivo, .plano, .google__lista li, .garantias li, .faq__item, .etapas__lista, .etapas__extra, .vitrine, .busca';
+  document.addEventListener('pointermove', function (e) {
+    var cartao = e.target.closest ? e.target.closest(seletor) : null;
+    if (!cartao) return;
+    var r = cartao.getBoundingClientRect();
+    cartao.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    cartao.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, { passive: true });
+})();
