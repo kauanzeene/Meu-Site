@@ -122,3 +122,133 @@
     cartao.style.setProperty('--my', (e.clientY - r.top) + 'px');
   }, { passive: true });
 })();
+
+/* ---------- Fogo vermelho no fundo ----------
+   Chamas e faíscas subindo do rodapé da tela, desenhadas num <canvas> pequeno
+   e esticado (fica leve até no celular). Para nos detalhes:
+   - quem pede "menos movimento" no aparelho vê só o brilho parado do CSS;
+   - a animação pausa quando a aba não está visível. */
+(function () {
+  'use strict';
+  var tela = document.querySelector('.fogo');
+  if (!tela || !tela.getContext) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var ctx = tela.getContext('2d');
+  var celular = window.matchMedia && window.matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+  var ESCALA = celular ? 0.3 : 0.4;           // resolução do desenho (menor = mais leve)
+  var INTERVALO = 1000 / (celular ? 30 : 60); // quadros por segundo
+  var INTENSIDADE = 1;                        // aumente (ex.: 1.3) para mais fogo
+
+  /* cores do fogo: do miolo amarelado ao vermelho escuro das pontas */
+  var cores = ['255,214,140', '255,140,60', '247,70,70', '220,26,74', '140,10,40'];
+  var sprites = cores.map(function (cor) {
+    var c = document.createElement('canvas');
+    c.width = c.height = 64;
+    var g = c.getContext('2d');
+    var grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    grad.addColorStop(0, 'rgba(' + cor + ',1)');
+    grad.addColorStop(0.35, 'rgba(' + cor + ',.55)');
+    grad.addColorStop(0.7, 'rgba(' + cor + ',.15)');
+    grad.addColorStop(1, 'rgba(' + cor + ',0)');
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 64, 64);
+    return c;
+  });
+
+  var L = 0, A = 0, larguraCss = 0, alturaCss = 0;
+  var chamas = [], faiscas = [];
+
+  function medir() {
+    var w = window.innerWidth, h = window.innerHeight;
+    /* no celular a barra de endereço muda a altura ao rolar: ignora mudanças pequenas */
+    if (w === larguraCss && Math.abs(h - alturaCss) < 120) return;
+    larguraCss = w; alturaCss = h;
+    L = tela.width = Math.max(1, Math.round(w * ESCALA));
+    A = tela.height = Math.max(1, Math.round(h * ESCALA));
+  }
+
+  function novaChama() {
+    var tam = (34 + Math.random() * 46) * ESCALA * (larguraCss < 500 ? 1.1 : 1);
+    chamas.push({
+      x: Math.random() * L,
+      y: A + tam * 0.3,
+      vx: (Math.random() - 0.5) * 0.25,
+      vy: -(0.6 + Math.random() * 0.8) * A / 380,
+      r: tam,
+      vida: 1,
+      perda: 0.012 + Math.random() * 0.014,
+      fase: Math.random() * 6.28
+    });
+  }
+
+  function novaFaisca() {
+    faiscas.push({
+      x: Math.random() * L,
+      y: A,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: -(0.6 + Math.random() * 1.2) * A / 500,
+      r: (0.8 + Math.random() * 1.4) * (ESCALA * 2),
+      vida: 1,
+      perda: 0.002 + Math.random() * 0.004,
+      fase: Math.random() * 6.28
+    });
+  }
+
+  var rodando = false, ultimo = 0, t = 0;
+
+  function quadro(agora) {
+    if (!rodando) return;
+    requestAnimationFrame(quadro);
+    if (agora - ultimo < INTERVALO - 1) return;
+    var passo = Math.min(3, (agora - ultimo) / 16.7 || 1);
+    ultimo = agora;
+    t += 0.016 * passo;
+
+    /* quantas chamas nascem por quadro, proporcional à largura da tela */
+    var nascem = (larguraCss / 40) * 0.16 * INTENSIDADE * passo;
+    while (nascem > 0) { if (Math.random() < nascem) novaChama(); nascem -= 1; }
+    if (Math.random() < 0.1 * INTENSIDADE * passo && faiscas.length < 40) novaFaisca();
+
+    ctx.clearRect(0, 0, L, A);
+    ctx.globalCompositeOperation = 'lighter';
+
+    for (var i = chamas.length - 1; i >= 0; i--) {
+      var p = chamas[i];
+      p.vida -= p.perda * passo;
+      if (p.vida <= 0) { chamas.splice(i, 1); continue; }
+      p.x += (p.vx + Math.sin(t * 2 + p.fase) * 0.18) * passo;
+      p.y += p.vy * passo;
+      var cor = Math.min(sprites.length - 1, Math.floor((1 - p.vida) * sprites.length));
+      var raio = p.r * (0.35 + p.vida * 0.75);
+      /* cada chama é uma "gota" mais alta que larga, para parecer labareda */
+      ctx.globalAlpha = p.vida * 0.2;
+      ctx.drawImage(sprites[cor], p.x - raio * 0.7, p.y - raio * 1.3, raio * 1.4, raio * 2.6);
+    }
+
+    for (var j = faiscas.length - 1; j >= 0; j--) {
+      var f = faiscas[j];
+      f.vida -= f.perda * passo;
+      if (f.vida <= 0 || f.y < -10) { faiscas.splice(j, 1); continue; }
+      f.x += (f.vx + Math.sin(t * 3 + f.fase) * 0.35) * passo;
+      f.y += f.vy * passo;
+      ctx.globalAlpha = f.vida * (0.55 + Math.sin(t * 12 + f.fase) * 0.35);
+      ctx.drawImage(sprites[1], f.x - f.r * 2, f.y - f.r * 2, f.r * 4, f.r * 4);
+    }
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = 'source-over';
+  }
+
+  function ligar() {
+    if (rodando || document.hidden) return;
+    rodando = true; ultimo = performance.now();
+    requestAnimationFrame(quadro);
+  }
+  function desligar() { rodando = false; }
+
+  medir();
+  tela.classList.add('aceso');
+  window.addEventListener('resize', medir, { passive: true });
+  document.addEventListener('visibilitychange', function () { document.hidden ? desligar() : ligar(); });
+  ligar();
+})();
